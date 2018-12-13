@@ -1,5 +1,5 @@
-# **FPGA PowerPoint  Game Engine  **
-# **By Alejandro Cabrerizo and William Zeurcher **
+# **FPGA PowerPoint  Game Engine**  
+**By Alejandro Cabrerizo and William Zeurcher **
 
 # **Low-level Description:**
 
