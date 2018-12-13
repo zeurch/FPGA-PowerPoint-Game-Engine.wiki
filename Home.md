@@ -55,9 +55,9 @@ Supported Tags  	Operation of tag
 [COLORBITS=____];	How many bits you wish to use for each color (RGB). Only use this if the image is not being stored 
                         in memory
 
-[WASDMovement];         This object will move with the “wasd” keys. Must also have the tag movable
+[WASDMovement];         This object will move with the “wasd” keys. Must also have the tag [MOVEABLE];
 
-[ARROWMovement];	This object will move with the  arrow keys. Must also have the tag movable
+[ARROWMovement];	This object will move with the  arrow keys. Must also have the tag [MOVEABLE];
 
 [SKIPX]; or [SKIPY];	Tell the compiler you wish to skip part of the picture.
 
