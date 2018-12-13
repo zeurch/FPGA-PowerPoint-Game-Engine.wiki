@@ -63,6 +63,19 @@ Supported Tags  	Operation of tag
 
 [VISIBLE];	        Tell the compiler you wish to control when this picture is visible.
 
+## **Protocol in this project**
+PS2-port (Created implication to use a ps2 keyboard and mouse)
+
+PNG files  (Loading PNG file; size reduction, color bit compression, ram storage format)  
+
+UART (Created implication to communicate to an Arduino)
+
+PowerPoint (Loading PowerPoint slides)
+
+VGA  (Created a protocol to communicate to the onboard chip)
+
+PWM controllers (Created PWM to control buzzers and mounters)
+
 
 # **Citations:**
 Timings from VGA screen: https://timetoexplore.net/blog/video-timings-vga-720p-1080p
