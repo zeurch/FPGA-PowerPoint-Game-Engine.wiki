@@ -21,7 +21,8 @@ When we were in lab, we noticed how hard it was to make any small change to what
 The next problem we had was loading pictures from the PowerPoint into ram instead of using registers (a very costly way of storing pictures). We first tried to load the pictures using Universal Asynchronous Receiver/Transmitter port (UART). We ran into some major problems with timing due to the protocol being asynchronous (no shared clock). We kept having corrupted data packets that would appear as random colored pixels.  We solved this problem by preloading all the ram using our c-sharp program.  However, this has led itself to another problem. We only have 2MB of SDRam (our ram of choice due to it speed), so we had to come up with a program to compress the pictures so more then just one or two could fit.  Besides just supporting pictures this program lets you make sprits using a horizontal line of pictures. This means you can now make it appear that the pictures have movement. 
 
 Another problem we ran into was screen tearing. This happened when an object is moving while it is still being drawn. A VGA monitor writes pixels one line at a time on the horizontal axis. This means if you are moving faster then it can write the object, edges will not look straight. To fix this problem we made a special clock for the animations to run on. Now, the animations only move while the screen is in it sync state (h-sync).  This fixed all the tearing problems.  
-Background:
+# **Background:**
+
 We were able to find a library in c-sharp that reads PowerPoints and gives the properties of each shape and pictures. This was the starting point of our project. We now could write a program that would copy a side from PowerPoint into Verilog. However, this program can only support up to 5 PowerPoint slides or it will not run.
 
 # **Useful Tags for PowerPoint:**
