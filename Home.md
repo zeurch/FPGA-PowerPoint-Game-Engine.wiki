@@ -62,4 +62,4 @@ Supported Tags  	Operation of tag
 
 # **Citations:**
 # **Videos and Pictures:**
-![](blob:https://imgur.com/16356a36-984f-4be5-bc29-97c53226076a)
+![](https://i.imgur.com/ncW8t0o.jpg)
