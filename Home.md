@@ -14,7 +14,7 @@ This game engine will give a developer an easy to use tool to make two-dimension
 
 # **Our Game:**
 We used this compiler to write our own version of “Flappy Bird”. Our version of Flappy Bird is a two-player game. One player places the pipes, while the other player, the bird, tries to go in-between the pipes. The bird in our game is controlled using your hand and a height sensor. The player who places the pipes use a joystick connected to an Arduino and a button. The Arduino communicates using the UART protocol with the FPGA. The joy stick, height sensor, and the button are contained in a 3’d printed box (see attached photo). The box also contains a fan, speaker, and a light ring to show your score. The fans are used when the bird experiences wind in the game.  To win the game, the bird tries to get a score of 36.  The bird can collect lives by running into clouds.  The player placing the pipes can only win by having the bird collide with pipes and louse all  the birds lives. The game starts off very easy; however, as the score increases the speed of the pipes also increase. 
-
+![](https://i.imgur.com/ncW8t0o.jpg)
 # **Problems and solutions:**
 When we were in lab, we noticed how hard it was to make any small change to what is being displayed on the screen. This led us to the idea of using a program that would be capable of making these changes for us. We also wish to have a visual way of designing what the screen would look like. This led us to using PowerPoint to design our screen layout.  
 
@@ -62,4 +62,3 @@ Supported Tags  	Operation of tag
 
 # **Citations:**
 # **Videos and Pictures:**
-![](https://i.imgur.com/ncW8t0o.jpg)
