@@ -3,9 +3,10 @@ By Alejandro Cabrerizo and William Zeurcher
 
 # **Low-level Description:**
 
-Our goal was to create a game engine capable of creating a basic two-dimensional game in Verilog to be played on a field programmable board (FPGA). This game engine will include an easy way to draw squares, pictures and sprits onto a screen using VGA.  The game will also include basic collisions with static object (boarders) and moving objects (other shapes and pictures). The game engine will support both mouse and keyboard-based movement. We plan on natively supporting the arrow keys and “wasd” movement with the option of expanding later.  
+Our goal was to create a game engine capable of creating a basic two-dimensional game in Verilog to be played on a field programmable board (FPGA). This game engine will include an easy way to draw squares, pictures and sprits onto a screen using  the VGA output.  The game will also include basic collisions with static object (boarders) and moving objects (other shapes and pictures). The game engine will support both mouse and keyboard-based movement. We plan on natively supporting the arrow keys and “wasd” movement with the option of expanding later.  
 
-The game engine will be written in two languages:  c-sharp, and Verilog. The c-sharp program is called “PowerPointVerilogEngineDesigner”. This program will convert a PowerPoint slide into Verilog code. This means the FPGA screen output will look like the PowerPoint side. Within PowerPoint the user will be able to give each shape/picture different properties. These properties include: how you will control the object movement (mouse, arrow keys, “wasd”), speed of any movement (based on frame rate), transparency, layers of objects, object boarders, and collisions/boundaries.  The c-sharp program creates a file called “I8Verilog_main.v”. This file is updated every time you run the c-sharp program and reflects any changes you made to the PowerPoint. There also are other supporting files written in Verilog. These files take care of handling communication between the mouse, keyboard, Universal Asynchronous Receiver/Transmitter port (UART) (you can use this to communicate with a computer or an Arduino), and the computer screen.  A program called Quatrus will compile all the Verilog code and “program” it to the FPGA. 
+The game engine is written in two languages:  c-sharp, and Verilog. The c-sharp program is called “PowerPointVerilogEngineDesigner”. This program will convert a PowerPoint slide into Verilog code. Within PowerPoint the user will be able to give each shape/picture different properties. These properties include: how you will control the object movement (mouse, arrow keys, “wasd”), speed of any movement (based on frame rate), transparency, layers of objects, object boarders, and collisions/boundaries. 
+The c-sharp program creates a file called “I8Verilog_main.v”. This file is updated every time you run the c-sharp program and reflects any changes you made to the PowerPoint. There also are other supporting files written in Verilog. These files take care of handling communication between the mouse, keyboard, Universal Asynchronous Receiver/Transmitter port (UART) (you can use this to communicate with a computer or an Arduino), and the computer screen.  A program called Quatrus will compile all the Verilog code and “program” it to the FPGA. 
 
 
 # **Problems and solutions:**
@@ -22,7 +23,8 @@ We used this compiler to write our own version of “Flappy Bird”. Our version
 
 
 # **Useful Tags for PowerPoint:**
-Supported Tags  	Operation of tag;
+Supported Tags  	Operation of tag
+
 [NAME=______];   	Gives the object a name. This is need on all objects and pictures
 
 [MOVEABLE];	        Tells the compiler to make this object movable. If you use this tag and don’t give it a desired 
