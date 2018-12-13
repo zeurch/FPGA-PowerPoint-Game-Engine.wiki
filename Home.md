@@ -65,4 +65,5 @@ Supported Tags  	Operation of tag
 
 
 # **Citations:**
+//Timings from https://timetoexplore.net/blog/video-timings-vga-720p-1080p
 # **Videos and Pictures:**
