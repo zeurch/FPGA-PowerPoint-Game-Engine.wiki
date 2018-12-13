@@ -35,6 +35,7 @@ Supported Tags  	Operation of tag;
 
 [AnimationSpeed=___];   The speed the object will travel per frame refresh (60 screen refreshes per second)(speed in in 
                         pixels)
+
 [MEMORY];	        Tell the compiler to store the picture into ram
 
 [COMPRESIONLEVEL=___];	How much you would like to compress the image. Default is one
